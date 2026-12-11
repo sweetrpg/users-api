@@ -1,3 +1,21 @@
+## [0.20.1] - 2026-12-11
+
+### 🐛 Bug Fixes
+
+- *(k8s)* Set ndots 2 on API pods
+- *(docker)* Build the users-api package
+- *(ci)* Require a green image build before preparing a release
+
+### 📚 Documentation
+
+- *(agents)* Document creating users by hand
+- Add the feature work checkpoint pointer
+
+### ⚙️ Miscellaneous Tasks
+
+- *(release)* Merge master into develop after v0.20.0
+- Update Go to 1.26.10
+- Test on MongoDB 8.0 and require a database for DB-backed tests
 ## [0.20.0] - 2026-11-06
 
 ### 🚀 Features
